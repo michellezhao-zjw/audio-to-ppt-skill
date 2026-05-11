@@ -1,0 +1,23 @@
+{
+  "name": "audio-to-ppt-skill",
+  "version": "1.0.0",
+  "description": "Convert audio files to professional PowerPoint presentations using Whisper and pptxgenjs",
+  "main": "generate_ppt.js",
+  "scripts": {
+    "generate": "node generate_ppt.js"
+  },
+  "keywords": [
+    "audio",
+    "ppt",
+    "powerpoint",
+    "whisper",
+    "transcription",
+    "ai",
+    "presentation"
+  ],
+  "author": "zhaojinwen2023-oss",
+  "license": "MIT",
+  "dependencies": {
+    "pptxgenjs": "^3.12.0"
+  }
+}
